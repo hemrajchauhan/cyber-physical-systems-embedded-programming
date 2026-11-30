@@ -1,0 +1,16 @@
+# MPLAB X generated output
+/build/
+/dist/
+/debug/
+/release/
+
+# MPLAB X machine-specific settings
+/nbproject/private/
+/nbproject/Makefile-local-default.mk
+
+# Editor and OS files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
